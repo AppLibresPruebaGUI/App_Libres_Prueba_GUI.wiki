@@ -1,5 +1,5 @@
 #### Bienbenido esta es la Wiki de Pruebas Gui
-
+***
 ### Aplicaciones en Ambientes libres
 ## Introdución
 Este proyecto no esta aislado a ser un unico proyecto sino mas bien es una parte del proyecto general el cual se encuentra dividido en tres partes las cuales son: 
@@ -7,9 +7,12 @@ Este proyecto no esta aislado a ser un unico proyecto sino mas bien es una parte
 * Recolección de Datos
 * Diseño de Pruebas
 * Generación de Reportes
-
+***
 # Contenido:
 
-##[ Pruebas Gui]( Pruebas Gui)
+* [Que es Pruebas Gui?]( Pruebas Gui)
+* [Por Que se necesita Pruebas Gui?](Wiki Pruebas Gui)
+
+
 
 
