@@ -12,7 +12,9 @@ Este proyecto no esta aislado a ser un unico proyecto sino mas bien es una parte
 
 * [Que es Pruebas Gui?]( Pruebas Gui)
 * [Por Que se necesita Pruebas Gui?](Wiki Pruebas Gui)
-
+   
+   Es la parte fundamental de todo el proyecto el cual estamos desarrollando en la materia de Aplicaciones en         
+   Ambientes Libres.
 
 
 
