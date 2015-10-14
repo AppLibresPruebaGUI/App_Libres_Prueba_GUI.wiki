@@ -1,6 +1,5 @@
 ### Bienbenido esta es la Wiki de Pruebas Gui
-![](https://onedrive.live.com/embed?cid=681C0A3FC6C67DA1&resid=681C0A3FC6C67DA1%213490&authkey=AI1TLUtMTig4bvE)
-***
+![](http://s17.postimg.org/a0zto5nob/12167446_10203958480917440_419026404_n.jpg)***
 ### Aplicaciones en Ambientes libres
 ## Introdución
 Este proyecto no esta aislado a ser un unico proyecto sino mas bien es una parte del proyecto general el cual se encuentra dividido en tres partes las cuales son: 
