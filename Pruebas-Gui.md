@@ -1,0 +1,1 @@
+Se encarga del diseño de la interfaz del usuario en la cual se representara todas las preguntas en forma de  un test, sobre el contenido que se desee evaluar.
