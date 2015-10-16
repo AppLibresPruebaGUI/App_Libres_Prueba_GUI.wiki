@@ -1,4 +1,4 @@
-### Bienbenido esta es la Wiki de Pruebas Gui
+### Bienvenido esta es la Wiki de Pruebas Gui
 ![](http://s17.postimg.org/a0zto5nob/12167446_10203958480917440_419026404_n.jpg)
 ***
 ### Aplicaciones en Ambientes libres
