@@ -17,11 +17,7 @@ Este proyecto no esta aislado a ser un unico proyecto sino mas bien es una parte
    Es la parte fundamental de todo el proyecto el cual estamos desarrollando en la materia de Aplicaciones en         
    Ambientes Libres.
 #Colaboradores
-*[Oscar Loor]  
-*[Carlos Sampedro]
-*[Angel Molina] 
-*[Stalin Guamán]  
-*[Fredy Bazante] 
-*[Juan Castillo] 
+
+
 
 
