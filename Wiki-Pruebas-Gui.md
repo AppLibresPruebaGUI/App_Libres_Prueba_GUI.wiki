@@ -50,8 +50,8 @@ El proyecto se encuentra actualmente en desarrollo.
 
 Fechas en los que estará activo el proyecto:
 
-*Inicio: 28-09-2015
+* Inicio: 28-09-2015
 
-*Hasta: 12-02-2016 (Podría Variar)
+* Hasta: 12-02-2016 (Podría Variar)
 
 ***
