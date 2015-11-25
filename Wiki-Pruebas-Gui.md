@@ -38,6 +38,16 @@ Leeremos datos de una base de datos previamente construida, lo interpretaremos y
 -	**Colaborador en general:** este tipo de suscripciones los interesados podrán ayudar en el proyecto con ideas desde el punto de vista de diseño u otros aspectos del proyecto.
 -	**Gente interesada:** este tipo de suscripción los interesados recibirán notificaciones de las versiones que se tengan disponibles para que las puedan utilizar. 
 
+### **Labels que se utilizaran para el desarrollo del proyecto**
+
+* **Ayuda necesitada.-** Es utilizado para describir que algún colaborador del proyecto necesita ayuda de alguna parte del proyecto.
+* **Bug.-** Este issue se utiliza para especificar que se ha encontrado un bug (error).
+* **Duplicado.-** Este issue van a utilizar los colaboradores para especificar que alguna parte o código funcional del proyecto está duplicado.
+* **Inválido.-** Se utiliza para dar a conocer que alguna parte no funciona.
+* **No se arreglara.-** Se utiliza para describir que alguna parte del proyecto no se va a arreglar.
+* **Pregunta.-** Este issue es utilizado para que los colaboradores realicen preguntas de cualquier tema en específico. 
+* **Tarea.-** Se utiliza para describir que el issue se trata de una tarea en específica que se debe realizar.
+
 #Colaboradores
 * [Fredy Bazante]( https://github.com/FreddyBazante)
 * [Juan Castillo]( https://github.com/juanfcreyes)
