@@ -14,8 +14,24 @@ Este proyecto no esta aislado a ser un unico proyecto sino mas bien es una parte
 * [Que es Pruebas Gui?]( Pruebas Gui)
 * [Por Que se necesita Pruebas Gui?](Wiki Pruebas Gui)
    
-   Es la parte fundamental de todo el proyecto el cual estamos desarrollando en la materia de Aplicaciones en         
-   Ambientes Libres.
+   Es la parte fundamental de todo el proyecto el cual estamos desarrollando en la materia de Aplicaciones en Ambientes Libres.
+
+##Objetivo Principal
+Leeremos datos de una base de datos previamente construida, lo interpretaremos y generaremos una interfaz gráfica, de ser necesario agregaremos nuevos campos y para finalizar agregaremos esta información a la base de datos
+***
+
+##Objetivos especificos
+ 
+1. Leeremos los datos de una base de datos generada por el modulo del grupo anterior.
+
+2. Interpretaremos este archivo y generaremos una interfaz gráfica
+
+3. Agregaremos nuevos campos los cuales permitiran al estudiante ingresar sus datos personales y otro tipo de información
+
+4. Agregaremos información a la base de datos para que el grupo correspondiente al siguiente modulo lo pueda utilizar
+
+***
+
 #Suscripciones
  **Hay tres tipos de suscripciones:**
 -	**Desarrollador:** este tipo de suscripción los interesados podrán formar parte del equipo de desarrolladores del proyecto, deberán tener conocimientos en HTML, JavaScript y CSS. 
