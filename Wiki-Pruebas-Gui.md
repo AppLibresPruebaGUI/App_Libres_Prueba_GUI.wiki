@@ -68,3 +68,16 @@ Fechas en los que estará activo el proyecto:
 ***
 
 ##Prototipo de Interfaces Gráficas
+
+
+#Interfaz para preguntas de opcion multiple
+![](https://github.com/AppLibresPruebaGUI/App_Libres_Prueba_GUI/blob/master/logos/opcionMultiple.PNG.png)
+
+#Interfaz para preguntas de Verdadero o falso
+![](https://github.com/AppLibresPruebaGUI/App_Libres_Prueba_GUI/blob/master/logos/preguntaVerdaderoFalso.PNG)
+
+#Interfaz para preguntas de completar
+![](https://github.com/AppLibresPruebaGUI/App_Libres_Prueba_GUI/blob/master/logos/completar.png)
+
+#Interfaz para preguntas de finalizar Preguntas
+![](https://github.com/AppLibresPruebaGUI/App_Libres_Prueba_GUI/blob/master/logos/finalizarPrueba.png)
