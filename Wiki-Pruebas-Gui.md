@@ -18,7 +18,6 @@ Este proyecto no esta aislado a ser un unico proyecto sino mas bien es una parte
 
 ##Objetivo Principal
 Leeremos datos de una base de datos previamente construida, lo interpretaremos y generaremos una interfaz gráfica, de ser necesario agregaremos nuevos campos y para finalizar agregaremos esta información a la base de datos
-***
 
 ##Objetivos especificos
  
