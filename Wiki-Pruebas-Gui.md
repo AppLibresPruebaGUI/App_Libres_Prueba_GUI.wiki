@@ -30,5 +30,5 @@ Este proyecto no esta aislado a ser un unico proyecto sino mas bien es una parte
 * [Fredy Bazante]( https://github.com/FreddyBazante)
 * [Juan Castillo]( https://github.com/juanfcreyes)
 
-#Estado del proyecto 
+###Estado del proyecto 
 En desarrollo
