@@ -43,7 +43,7 @@ Leeremos datos de una base de datos previamente construida, lo interpretaremos y
 - Para Suscribirse primero se debe ingresar a la página web en el siguiente enlace:
 
 
-* * http://applibrespruebagui.github.io/App_Libres_Prueba_GUI/
+      * http://applibrespruebagui.github.io/App_Libres_Prueba_GUI/
 
 
 - El la parte inferior se puede realizar la suscripción.
@@ -51,6 +51,8 @@ Leeremos datos de una base de datos previamente construida, lo interpretaremos y
 
 
 - Los campos necesarios (obligatorios) para la suscripción son:
+
+
         1. Dirección de correo
         2. Nombre
         3. Apellido
