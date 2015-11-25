@@ -38,6 +38,39 @@ Leeremos datos de una base de datos previamente construida, lo interpretaremos y
 -	**Colaborador en general:** este tipo de suscripciones los interesados podrán ayudar en el proyecto con ideas desde el punto de vista de diseño u otros aspectos del proyecto.
 -	**Gente interesada:** este tipo de suscripción los interesados recibirán notificaciones de las versiones que se tengan disponibles para que las puedan utilizar. 
 
+#Guía de suscripción:
+
+- Para Suscribirse primero se debe ingresar a la página web en el siguiente enlace:
+
+
+* * http://applibrespruebagui.github.io/App_Libres_Prueba_GUI/
+
+
+- El la parte inferior se puede realizar la suscripción.
+- A su vez se encuentra marcado con un * los campos de caracter obligatorio.
+
+
+- Los campos necesarios (obligatorios) para la suscripción son:
+        1. Dirección de correo
+        2. Nombre
+        3. Apellido
+        4. Tipo de Suscriptor
+        2. Colaborador en general
+        3. Gente interesada
+
+- Dependiendo del tipo de suscripcion que se desee existirá los siguientes tipos:
+
+
+        1. Desarrollador
+        2. Colaborador en general
+        3. Gente interesada
+
+- Una vez que se seleccione la opción de suscribirse se le notificará via E-mail con un correo de confirmación de su suscripcion en MailChimp.
+- Como ultimo paso se le pedirá al suscriptor que verifique que no es un robot mediante un reCAPTCHA.
+- Confirmada la suscripción se le mostrará un mensaje de confirmación "Suscripción confirmada".
+
+
+ 
 ### **Labels que se utilizaran para el desarrollo del proyecto**
 
 * **Ayuda necesitada.-** Es utilizado para describir que algún colaborador del proyecto necesita ayuda de alguna parte del proyecto.
@@ -65,7 +98,6 @@ Fechas en los que estará activo el proyecto:
 
 * Hasta: 12-02-2016 (Podría Variar)
 
-***
 
 ##Prototipo de Interfaces Gráficas
 
