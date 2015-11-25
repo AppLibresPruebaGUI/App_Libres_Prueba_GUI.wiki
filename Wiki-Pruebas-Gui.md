@@ -71,7 +71,7 @@ Fechas en los que estará activo el proyecto:
 
 
 #Interfaz para preguntas de opcion multiple
-![](https://github.com/AppLibresPruebaGUI/App_Libres_Prueba_GUI/blob/master/logos/opcionMultiple.PNG.png)
+![](https://github.com/AppLibresPruebaGUI/App_Libres_Prueba_GUI/blob/master/logos/opcionMultiple.PNG)
 
 #Interfaz para preguntas de Verdadero o falso
 ![](https://github.com/AppLibresPruebaGUI/App_Libres_Prueba_GUI/blob/master/logos/preguntaVerdaderoFalso.PNG)
