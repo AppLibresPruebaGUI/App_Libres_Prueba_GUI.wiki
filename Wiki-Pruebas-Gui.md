@@ -23,7 +23,7 @@ Leeremos datos de una base de datos previamente construida, lo interpretaremos y
 ##Objetivos Específicos
  
 1. Leeremos los datos de una base de datos generada por el modulo del grupo anterior.
- 2. Hola
+   2. Hola
 2. Interpretaremos este archivo y generaremos una interfaz gráfica
 
 3. Agregaremos nuevos campos los cuales permitirán al estudiante ingresar sus datos personales y otro tipo de información
